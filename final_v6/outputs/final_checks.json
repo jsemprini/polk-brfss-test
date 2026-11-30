@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "source_commit": "a3620793e732ebbc1d41990f5fbdc9c83425de80",
+  "protected_files": 246,
+  "notebook_cells_executed": 44,
+  "engine": "IPython in-process; Colab host not tested",
+  "primary_table_comparisons": 24,
+  "v5_tables_reproduced": 38,
+  "nci_rows_verified": 297,
+  "nci_periods": 4,
+  "mandatory_package_checks": 6,
+  "report_pages": {
+    "Polk_BRFSS_Final_Findings": 12,
+    "Polk_BRFSS_NCI_Audit": 6,
+    "Polk_BRFSS_One_Page_Brief": 1
+  },
+  "word_pages_match_pdf": true,
+  "layout_review": "All pages reviewed; final changed pages re-rendered and inspected",
+  "intersectional_outcome_estimates": false,
+  "scope": "Only final_v6 additions"
+}

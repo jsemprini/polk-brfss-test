@@ -1,0 +1,40 @@
+{
+  "map_url": "https://sae.cancer.gov/nhis-brfss/estimates/current-smoking.html",
+  "map_script": "https://sae.cancer.gov/j/mapscript.js",
+  "service_configuration": "https://sae.cancer.gov/j/arcGIS_Server_URL.js",
+  "service": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer",
+  "discovery_hashes": [
+    {
+      "file": "current-smoking.html",
+      "sha256": "8892518d9f3c33d95c2ea47dfbc06bba0364b7233e2e9d23175007424272a469"
+    },
+    {
+      "file": "nci_table_213_metadata.json",
+      "sha256": "0b05eedd5e0b4f745b0d325a9a3b2eb94aee3405eb148c9877f143207258b825"
+    },
+    {
+      "file": "arcGIS_Server_URL.js",
+      "sha256": "f13d69f3ecd91ba37657a3364473da5ce38ea3004c51149b3d5cd289316aa6f2"
+    },
+    {
+      "file": "mapscript.js",
+      "sha256": "11b72a658026ae22c38ea9ff0b7ccb93d84dae3192a7e72dabeaa48d5b7ea48e"
+    },
+    {
+      "file": "nci_table_6_metadata.json",
+      "sha256": "9bba052e9da24e430b260650eb61396a9928b4fc253913e3a503ff9de4a22c08"
+    },
+    {
+      "file": "maphelperfunctions.js",
+      "sha256": "3a17efc2408aa23b6abcb50da86a812051081579a60bb6e9e08d68883fa2506a"
+    },
+    {
+      "file": "nci_table_8_metadata.json",
+      "sha256": "da69bf78a58f3973ba48d19c0e2c3c94558288e14c005d4408811b374a30613e"
+    },
+    {
+      "file": "nci_service.json",
+      "sha256": "ceb00d8011e8ec735b9274e91519161b5ddbf7560b579ea3e70bdd2e5a7e7703"
+    }
+  ]
+}

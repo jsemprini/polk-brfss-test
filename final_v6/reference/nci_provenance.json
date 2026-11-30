@@ -1,0 +1,50 @@
+[
+  {
+    "file": "nci_county_2011-2013.json",
+    "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/8/query?where=STATE_AB%3D%27IA%27&outFields=County_Name%2CFIPSN%2CCurrent_Both_EstPct%2CCurrent_Both_LowCI%2CCurrent_Both_HiCI%2CCurrent_Male_EstPct%2CCurrent_Male_LowCI%2CCurrent_Male_HiCI%2CCurrent_Female_EstPct%2CCurrent_Female_LowCI%2CCurrent_Female_HiCI&returnGeometry=false&f=json",
+    "sha256": "908ae6530ec035adb7df7b0a2e6207e87ba9d5dee58ba68686e9518fcfb7ef5d",
+    "retrieved": "2026-11-30"
+  },
+  {
+    "file": "nci_state_2011-2013.json",
+    "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/205/query?where=tbl_STATE_AB%3D%27IA%27&outFields=tbl_STATE_NAME%2Ctbl_STATE_FIPS%2CCurrent_Both_EstPct%2CCurrent_Both_LowCI%2CCurrent_Both_HiCI%2CCurrent_Male_EstPct%2CCurrent_Male_LowCI%2CCurrent_Male_HiCI%2CCurrent_Female_EstPct%2CCurrent_Female_LowCI%2CCurrent_Female_HiCI&returnGeometry=false&f=json",
+    "sha256": "404a9aa9db70f809762db52a12af3715d98b0e8bf444a0b27ff52a4b1882603b",
+    "retrieved": "2026-11-30"
+  },
+  {
+    "file": "nci_county_2014-2016.json",
+    "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/5/query?where=STATE_AB%3D%27IA%27&outFields=County_Name%2CFIPSN%2CCurrent_Both_EstPct%2CCurrent_Both_LowCI%2CCurrent_Both_HiCI%2CCurrent_Male_EstPct%2CCurrent_Male_LowCI%2CCurrent_Male_HiCI%2CCurrent_Female_EstPct%2CCurrent_Female_LowCI%2CCurrent_Female_HiCI&returnGeometry=false&f=json",
+    "sha256": "c1543c506df41562ecc3429ee9ae59299a2410991f63959c6df09a6b9e0ffc4b",
+    "retrieved": "2026-11-30"
+  },
+  {
+    "file": "nci_state_2014-2016.json",
+    "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/206/query?where=tbl_STATE_AB%3D%27IA%27&outFields=tbl_STATE_NAME%2Ctbl_STATE_FIPS%2CCurrent_Both_EstPct%2CCurrent_Both_LowCI%2CCurrent_Both_HiCI%2CCurrent_Male_EstPct%2CCurrent_Male_LowCI%2CCurrent_Male_HiCI%2CCurrent_Female_EstPct%2CCurrent_Female_LowCI%2CCurrent_Female_HiCI&returnGeometry=false&f=json",
+    "sha256": "8099f863e2b85fc0cc28b3e554ccd31dc7a29f21a7536c565225bf907350ea60",
+    "retrieved": "2026-11-30"
+  },
+  {
+    "file": "nci_county_2017-2019.json",
+    "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/4/query?where=STATE_AB%3D%27IA%27&outFields=County_Name%2CFIPSN%2CCurrent_Both_EstPct%2CCurrent_Both_LowCI%2CCurrent_Both_HiCI%2CCurrent_Male_EstPct%2CCurrent_Male_LowCI%2CCurrent_Male_HiCI%2CCurrent_Female_EstPct%2CCurrent_Female_LowCI%2CCurrent_Female_HiCI&returnGeometry=false&f=json",
+    "sha256": "aa7b6b5cb4c38581da1f44e1d9964d5cf38dffe0b0cd1141cbb1042863648939",
+    "retrieved": "2026-11-30"
+  },
+  {
+    "file": "nci_state_2017-2019.json",
+    "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/207/query?where=tbl_STATE_AB%3D%27IA%27&outFields=tbl_STATE_NAME%2Ctbl_STATE_FIPS%2CCurrent_Both_EstPct%2CCurrent_Both_LowCI%2CCurrent_Both_HiCI%2CCurrent_Male_EstPct%2CCurrent_Male_LowCI%2CCurrent_Male_HiCI%2CCurrent_Female_EstPct%2CCurrent_Female_LowCI%2CCurrent_Female_HiCI&returnGeometry=false&f=json",
+    "sha256": "1f3e7ee1a822ff923e7fdfe614297c91359416531b2c6cee9dbebe5f759ef939",
+    "retrieved": "2026-11-30"
+  },
+  {
+    "file": "nci_county_2021-2023.json",
+    "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/6/query?where=STATE_AB%3D%27IA%27&outFields=County_Name%2CFIPSN%2CCurrent_Both_EstPct%2CCurrent_Both_LowCI%2CCurrent_Both_HiCI%2CCurrent_Male_EstPct%2CCurrent_Male_LowCI%2CCurrent_Male_HiCI%2CCurrent_Female_EstPct%2CCurrent_Female_LowCI%2CCurrent_Female_HiCI&returnGeometry=false&f=json",
+    "sha256": "8a6800171028a41faa60039d51792b3b3ce9f93f2db9d385417a6abd866ec705",
+    "retrieved": "2026-11-30"
+  },
+  {
+    "file": "nci_state_2021-2023.json",
+    "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/213/query?where=tbl_STATE_AB%3D%27IA%27&outFields=tbl_STATE_NAME%2Ctbl_STATE_FIPS%2CCurrent_Both_EstPct%2CCurrent_Both_LowCI%2CCurrent_Both_HiCI%2CCurrent_Male_EstPct%2CCurrent_Male_LowCI%2CCurrent_Male_HiCI%2CCurrent_Female_EstPct%2CCurrent_Female_LowCI%2CCurrent_Female_HiCI&returnGeometry=false&f=json",
+    "sha256": "c1617971934ff39ec0f4dc9e68e67427e1397008c5053118a30afd97fd8a8e75",
+    "retrieved": "2026-11-30"
+  }
+]

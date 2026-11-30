@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "protected_files": 246,
+  "v5_tables_reproduced": 38,
+  "nci_v5_rows_verified": 297,
+  "nci_periods": 4,
+  "mandatory_samplics_checks": 6,
+  "sex_by_demographic_prevalences_estimated": false,
+  "primary_result_table_comparisons": 24,
+  "planning_design_effect": "Projected from full marginal design effect and cell Kish factor; scenarios supplied"
+}

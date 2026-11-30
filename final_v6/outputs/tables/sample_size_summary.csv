@@ -1,0 +1,289 @@
+variable,level,target,scenario,min_current_cell_n,max_current_cell_n,min_required_cell_n,max_required_cell_n,max_additional_cell_n,met_both_sexes,equivalent_years,annual_polk_n_for_5yr
+income,<$25k,smoking_precision_5pp,projected_design,208,338,490,547,282,False,11.778846153846153,2317
+income,<$25k,smoking_precision_5pp,kish_only,208,338,484,540,276,False,11.634615384615385,2289
+income,<$25k,smoking_precision_5pp,fixed_deff_1_5,208,338,463,463,255,False,11.129807692307692,2190
+income,<$25k,smoking_precision_5pp,fixed_deff_2_0,208,338,618,618,410,False,14.85576923076923,2922
+income,<$25k,smoking_screen,projected_design,208,338,80,89,0,True,1.9230769230769231,379
+income,<$25k,smoking_screen,kish_only,208,338,79,88,0,True,1.8990384615384615,374
+income,<$25k,smoking_screen,fixed_deff_1_5,208,338,75,75,0,True,1.8028846153846154,355
+income,<$25k,smoking_screen,fixed_deff_2_0,208,338,100,100,0,True,2.4038461538461537,473
+income,<$25k,smoking_difference_5pp,projected_design,208,338,2000,2233,1895,False,48.07692307692308,9456
+income,<$25k,smoking_difference_5pp,kish_only,208,338,1974,2204,1866,False,47.45192307692308,9333
+income,<$25k,smoking_difference_5pp,fixed_deff_1_5,208,338,1890,1890,1682,False,45.43269230769231,8936
+income,<$25k,smoking_difference_5pp,fixed_deff_2_0,208,338,2520,2520,2312,False,60.57692307692308,11915
+income,<$25k,smoking_ratio_1_5,projected_design,208,338,403,450,195,False,9.6875,1906
+income,<$25k,smoking_ratio_1_5,kish_only,208,338,398,444,190,False,9.567307692307692,1882
+income,<$25k,smoking_ratio_1_5,fixed_deff_1_5,208,338,381,381,173,False,9.158653846153847,1802
+income,<$25k,smoking_ratio_1_5,fixed_deff_2_0,208,338,507,507,299,False,12.1875,2398
+income,<$25k,quit_precision_10pp,projected_design,45,56,148,172,127,False,19.11111111111111,3759
+income,<$25k,quit_precision_10pp,kish_only,45,56,153,177,132,False,19.666666666666668,3869
+income,<$25k,quit_precision_10pp,fixed_deff_1_5,45,56,144,144,99,False,16.0,3147
+income,<$25k,quit_precision_10pp,fixed_deff_2_0,45,56,192,192,147,False,21.333333333333332,4196
+income,<$25k,quit_difference_10pp,projected_design,45,56,603,699,654,False,77.66666666666667,15276
+income,<$25k,quit_difference_10pp,kish_only,45,56,621,720,675,False,80.0,15735
+income,<$25k,quit_difference_10pp,fixed_deff_1_5,45,56,585,585,540,False,65.0,12785
+income,<$25k,quit_difference_10pp,fixed_deff_2_0,45,56,779,779,734,False,86.55555555555556,17024
+income,$25k-<50k,smoking_precision_5pp,projected_design,472,604,354,391,0,True,3.75,738
+income,$25k-<50k,smoking_precision_5pp,kish_only,472,604,357,394,0,True,3.781779661016949,744
+income,$25k-<50k,smoking_precision_5pp,fixed_deff_1_5,472,604,335,335,0,True,3.5487288135593222,698
+income,$25k-<50k,smoking_precision_5pp,fixed_deff_2_0,472,604,447,447,0,True,4.735169491525424,932
+income,$25k-<50k,smoking_screen,projected_design,472,604,83,91,0,True,0.8792372881355932,173
+income,$25k-<50k,smoking_screen,kish_only,472,604,83,92,0,True,0.8792372881355932,173
+income,$25k-<50k,smoking_screen,fixed_deff_1_5,472,604,78,78,0,True,0.826271186440678,163
+income,$25k-<50k,smoking_screen,fixed_deff_2_0,472,604,104,104,0,True,1.1016949152542372,217
+income,$25k-<50k,smoking_difference_5pp,projected_design,472,604,1443,1594,990,False,15.286016949152541,3007
+income,$25k-<50k,smoking_difference_5pp,kish_only,472,604,1456,1608,1004,False,15.423728813559322,3034
+income,$25k-<50k,smoking_difference_5pp,fixed_deff_1_5,472,604,1367,1367,895,False,14.48093220338983,2849
+income,$25k-<50k,smoking_difference_5pp,fixed_deff_2_0,472,604,1823,1823,1351,False,19.3114406779661,3799
+income,$25k-<50k,smoking_ratio_1_5,projected_design,472,604,724,799,252,False,7.669491525423729,1509
+income,$25k-<50k,smoking_ratio_1_5,kish_only,472,604,730,806,258,False,7.733050847457627,1521
+income,$25k-<50k,smoking_ratio_1_5,fixed_deff_1_5,472,604,686,686,214,False,7.266949152542373,1430
+income,$25k-<50k,smoking_ratio_1_5,fixed_deff_2_0,472,604,914,914,442,False,9.682203389830509,1905
+income,$25k-<50k,quit_precision_10pp,projected_design,54,65,166,213,159,False,19.72222222222222,3879
+income,$25k-<50k,quit_precision_10pp,kish_only,54,65,165,212,158,False,19.62962962962963,3861
+income,$25k-<50k,quit_precision_10pp,fixed_deff_1_5,54,65,144,144,90,False,13.333333333333334,2623
+income,$25k-<50k,quit_precision_10pp,fixed_deff_2_0,54,65,192,192,138,False,17.77777777777778,3497
+income,$25k-<50k,quit_difference_10pp,projected_design,54,65,674,866,812,False,80.18518518518519,15771
+income,$25k-<50k,quit_difference_10pp,kish_only,54,65,670,861,807,False,79.72222222222223,15680
+income,$25k-<50k,quit_difference_10pp,fixed_deff_1_5,54,65,585,585,531,False,54.166666666666664,10654
+income,$25k-<50k,quit_difference_10pp,fixed_deff_2_0,54,65,779,779,725,False,72.12962962962963,14187
+income,$50k-<75k,smoking_precision_5pp,projected_design,372,392,294,314,0,True,4.220430107526882,831
+income,$50k-<75k,smoking_precision_5pp,kish_only,372,392,274,292,0,True,3.924731182795699,772
+income,$50k-<75k,smoking_precision_5pp,fixed_deff_1_5,372,392,261,261,0,True,3.5080645161290325,690
+income,$50k-<75k,smoking_precision_5pp,fixed_deff_2_0,372,392,348,348,0,True,4.67741935483871,920
+income,$50k-<75k,smoking_screen,projected_design,372,392,126,135,0,True,1.814516129032258,357
+income,$50k-<75k,smoking_screen,kish_only,372,392,118,125,0,True,1.6801075268817205,331
+income,$50k-<75k,smoking_screen,fixed_deff_1_5,372,392,112,112,0,True,1.5053763440860215,297
+income,$50k-<75k,smoking_screen,fixed_deff_2_0,372,392,149,149,0,True,2.002688172043011,394
+income,$50k-<75k,smoking_difference_5pp,projected_design,372,392,1197,1278,906,False,17.177419354838708,3379
+income,$50k-<75k,smoking_difference_5pp,kish_only,372,392,1116,1192,820,False,16.021505376344088,3152
+income,$50k-<75k,smoking_difference_5pp,fixed_deff_1_5,372,392,1064,1064,692,False,14.301075268817204,2813
+income,$50k-<75k,smoking_difference_5pp,fixed_deff_2_0,372,392,1418,1418,1046,False,19.059139784946236,3749
+income,$50k-<75k,smoking_ratio_1_5,projected_design,372,392,1107,1182,810,False,15.887096774193548,3125
+income,$50k-<75k,smoking_ratio_1_5,kish_only,372,392,1033,1102,730,False,14.811827956989248,2914
+income,$50k-<75k,smoking_ratio_1_5,fixed_deff_1_5,372,392,984,984,612,False,13.225806451612904,2602
+income,$50k-<75k,smoking_ratio_1_5,fixed_deff_2_0,372,392,1312,1312,940,False,17.634408602150536,3469
+income,$50k-<75k,quit_precision_10pp,projected_design,29,32,142,166,134,False,25.9375,5102
+income,$50k-<75k,quit_precision_10pp,kish_only,29,32,143,168,136,False,26.25,5163
+income,$50k-<75k,quit_precision_10pp,fixed_deff_1_5,29,32,144,144,115,False,24.82758620689655,4884
+income,$50k-<75k,quit_precision_10pp,fixed_deff_2_0,29,32,192,192,163,False,33.10344827586207,6511
+income,$50k-<75k,quit_difference_10pp,projected_design,29,32,578,676,644,False,105.625,20775
+income,$50k-<75k,quit_difference_10pp,kish_only,29,32,583,681,649,False,106.40625,20928
+income,$50k-<75k,quit_difference_10pp,fixed_deff_1_5,29,32,585,585,556,False,100.86206896551724,19838
+income,$50k-<75k,quit_difference_10pp,fixed_deff_2_0,29,32,779,779,750,False,134.31034482758622,26417
+income,$75k+,smoking_precision_5pp,projected_design,861,1142,217,234,0,True,1.3588850174216027,268
+income,$75k+,smoking_precision_5pp,kish_only,861,1142,193,208,0,True,1.207897793263647,238
+income,$75k+,smoking_precision_5pp,fixed_deff_1_5,861,1142,209,209,0,True,1.213704994192799,239
+income,$75k+,smoking_precision_5pp,fixed_deff_2_0,861,1142,278,278,0,True,1.6144018583042974,318
+income,$75k+,smoking_screen,projected_design,861,1142,217,234,0,True,1.3588850174216027,268
+income,$75k+,smoking_screen,kish_only,861,1142,193,208,0,True,1.207897793263647,238
+income,$75k+,smoking_screen,fixed_deff_1_5,861,1142,209,209,0,True,1.213704994192799,239
+income,$75k+,smoking_screen,fixed_deff_2_0,861,1142,278,278,0,True,1.6144018583042974,318
+income,$75k+,smoking_difference_5pp,projected_design,861,1142,671,724,0,True,4.204413472706156,827
+income,$75k+,smoking_difference_5pp,kish_only,861,1142,596,644,0,True,3.7398373983739837,736
+income,$75k+,smoking_difference_5pp,fixed_deff_1_5,861,1142,645,645,0,True,3.745644599303136,737
+income,$75k+,smoking_difference_5pp,fixed_deff_2_0,861,1142,860,860,0,True,4.994192799070848,983
+income,$75k+,smoking_ratio_1_5,projected_design,861,1142,1911,2064,1203,False,11.986062717770034,2358
+income,$75k+,smoking_ratio_1_5,kish_only,861,1142,1698,1834,973,False,10.65040650406504,2095
+income,$75k+,smoking_ratio_1_5,fixed_deff_1_5,861,1142,1837,1837,976,False,10.667828106852497,2099
+income,$75k+,smoking_ratio_1_5,fixed_deff_2_0,861,1142,2450,2450,1589,False,14.227642276422765,2799
+income,$75k+,quit_precision_10pp,projected_design,34,68,140,142,106,False,20.58823529411765,4050
+income,$75k+,quit_precision_10pp,kish_only,34,68,142,144,108,False,20.88235294117647,4108
+income,$75k+,quit_precision_10pp,fixed_deff_1_5,34,68,144,144,110,False,21.176470588235293,4165
+income,$75k+,quit_precision_10pp,fixed_deff_2_0,34,68,192,192,158,False,28.235294117647058,5554
+income,$75k+,quit_difference_10pp,projected_design,34,68,570,577,536,False,83.82352941176471,16487
+income,$75k+,quit_difference_10pp,kish_only,34,68,578,584,544,False,85.0,16718
+income,$75k+,quit_difference_10pp,fixed_deff_1_5,34,68,585,585,551,False,86.02941176470588,16921
+income,$75k+,quit_difference_10pp,fixed_deff_2_0,34,68,779,779,745,False,114.55882352941177,22532
+education,Less than high school,smoking_precision_5pp,projected_design,143,144,466,540,396,False,18.75,3688
+education,Less than high school,smoking_precision_5pp,kish_only,143,144,459,532,388,False,18.47222222222222,3634
+education,Less than high school,smoking_precision_5pp,fixed_deff_1_5,143,144,429,429,286,False,15.0,2951
+education,Less than high school,smoking_precision_5pp,fixed_deff_2_0,143,144,572,572,429,False,20.0,3934
+education,Less than high school,smoking_screen,projected_design,143,144,82,95,0,True,3.298611111111111,649
+education,Less than high school,smoking_screen,kish_only,143,144,81,94,0,True,3.263888888888889,642
+education,Less than high school,smoking_screen,fixed_deff_1_5,143,144,75,75,0,True,2.6223776223776225,516
+education,Less than high school,smoking_screen,fixed_deff_2_0,143,144,100,100,0,True,3.4965034965034967,688
+education,Less than high school,smoking_difference_5pp,projected_design,143,144,1900,2204,2060,False,76.52777777777777,15052
+education,Less than high school,smoking_difference_5pp,kish_only,143,144,1872,2171,2027,False,75.38194444444444,14827
+education,Less than high school,smoking_difference_5pp,fixed_deff_1_5,143,144,1749,1749,1606,False,61.15384615384615,12028
+education,Less than high school,smoking_difference_5pp,fixed_deff_2_0,143,144,2332,2332,2189,False,81.53846153846153,16037
+education,Less than high school,smoking_ratio_1_5,projected_design,143,144,487,565,421,False,19.618055555555557,3859
+education,Less than high school,smoking_ratio_1_5,kish_only,143,144,480,556,412,False,19.305555555555557,3798
+education,Less than high school,smoking_ratio_1_5,fixed_deff_1_5,143,144,448,448,305,False,15.664335664335665,3081
+education,Less than high school,smoking_ratio_1_5,fixed_deff_2_0,143,144,597,597,454,False,20.874125874125873,4106
+education,Less than high school,quit_precision_10pp,projected_design,18,29,147,166,148,False,46.111111111111114,9070
+education,Less than high school,quit_precision_10pp,kish_only,18,29,147,166,148,False,46.111111111111114,9070
+education,Less than high school,quit_precision_10pp,fixed_deff_1_5,18,29,144,144,126,False,40.0,7868
+education,Less than high school,quit_precision_10pp,fixed_deff_2_0,18,29,192,192,174,False,53.333333333333336,10490
+education,Less than high school,quit_difference_10pp,projected_design,18,29,597,676,658,False,187.77777777777777,36933
+education,Less than high school,quit_difference_10pp,kish_only,18,29,597,676,658,False,187.77777777777777,36933
+education,Less than high school,quit_difference_10pp,fixed_deff_1_5,18,29,585,585,567,False,162.5,31961
+education,Less than high school,quit_difference_10pp,fixed_deff_2_0,18,29,779,779,761,False,216.38888888888889,42560
+education,High school graduate,smoking_precision_5pp,projected_design,642,657,355,415,0,True,3.2320872274143304,636
+education,High school graduate,smoking_precision_5pp,kish_only,642,657,359,420,0,True,3.2710280373831777,644
+education,High school graduate,smoking_precision_5pp,fixed_deff_1_5,642,657,359,359,0,True,2.79595015576324,550
+education,High school graduate,smoking_precision_5pp,fixed_deff_2_0,642,657,478,478,0,True,3.722741433021807,733
+education,High school graduate,smoking_screen,projected_design,642,657,75,87,0,True,0.677570093457944,134
+education,High school graduate,smoking_screen,kish_only,642,657,76,88,0,True,0.6853582554517134,135
+education,High school graduate,smoking_screen,fixed_deff_1_5,642,657,75,75,0,True,0.5841121495327103,115
+education,High school graduate,smoking_screen,fixed_deff_2_0,642,657,100,100,0,True,0.778816199376947,154
+education,High school graduate,smoking_difference_5pp,projected_design,642,657,1447,1691,1049,False,13.169781931464174,2591
+education,High school graduate,smoking_difference_5pp,kish_only,642,657,1465,1712,1070,False,13.333333333333334,2623
+education,High school graduate,smoking_difference_5pp,fixed_deff_1_5,642,657,1462,1462,820,False,11.386292834890966,2240
+education,High school graduate,smoking_difference_5pp,fixed_deff_2_0,642,657,1949,1949,1307,False,15.179127725856699,2986
+education,High school graduate,smoking_ratio_1_5,projected_design,642,657,610,713,71,False,5.552959501557632,1093
+education,High school graduate,smoking_ratio_1_5,kish_only,642,657,618,722,80,False,5.623052959501558,1106
+education,High school graduate,smoking_ratio_1_5,fixed_deff_1_5,642,657,617,617,0,True,4.805295950155763,946
+education,High school graduate,smoking_ratio_1_5,fixed_deff_2_0,642,657,822,822,180,False,6.401869158878505,1260
+education,High school graduate,quit_precision_10pp,projected_design,81,83,157,159,76,False,9.691358024691358,1907
+education,High school graduate,quit_precision_10pp,kish_only,81,83,160,162,79,False,9.876543209876543,1943
+education,High school graduate,quit_precision_10pp,fixed_deff_1_5,81,83,144,144,63,False,8.88888888888889,1749
+education,High school graduate,quit_precision_10pp,fixed_deff_2_0,81,83,192,192,111,False,11.851851851851851,2332
+education,High school graduate,quit_difference_10pp,projected_design,81,83,638,648,565,False,39.382716049382715,7746
+education,High school graduate,quit_difference_10pp,kish_only,81,83,649,658,575,False,40.06172839506173,7880
+education,High school graduate,quit_difference_10pp,fixed_deff_1_5,81,83,585,585,504,False,36.111111111111114,7103
+education,High school graduate,quit_difference_10pp,fixed_deff_2_0,81,83,779,779,698,False,48.08641975308642,9458
+education,Some college,smoking_precision_5pp,projected_design,593,678,255,286,0,True,2.1500843170320403,423
+education,Some college,smoking_precision_5pp,kish_only,593,678,264,297,0,True,2.2259696458684655,438
+education,Some college,smoking_precision_5pp,fixed_deff_1_5,593,678,276,276,0,True,2.327150084317032,458
+education,Some college,smoking_precision_5pp,fixed_deff_2_0,593,678,367,367,0,True,3.094435075885329,609
+education,Some college,smoking_screen,projected_design,593,678,96,108,0,True,0.8094435075885329,160
+education,Some college,smoking_screen,kish_only,593,678,100,112,0,True,0.8431703204047217,166
+education,Some college,smoking_screen,fixed_deff_1_5,593,678,104,104,0,True,0.8768971332209107,173
+education,Some college,smoking_screen,fixed_deff_2_0,593,678,139,139,0,True,1.1720067453625633,231
+education,Some college,smoking_difference_5pp,projected_design,593,678,1039,1167,489,False,8.76053962900506,1724
+education,Some college,smoking_difference_5pp,kish_only,593,678,1076,1209,531,False,9.072512647554806,1785
+education,Some college,smoking_difference_5pp,fixed_deff_1_5,593,678,1123,1123,530,False,9.468802698145025,1863
+education,Some college,smoking_difference_5pp,fixed_deff_2_0,593,678,1497,1497,904,False,12.622259696458684,2483
+education,Some college,smoking_ratio_1_5,projected_design,593,678,845,949,271,False,7.124789207419899,1402
+education,Some college,smoking_ratio_1_5,kish_only,593,678,875,983,305,False,7.377740303541315,1452
+education,Some college,smoking_ratio_1_5,fixed_deff_1_5,593,678,913,913,320,False,7.698145025295109,1515
+education,Some college,smoking_ratio_1_5,fixed_deff_2_0,593,678,1218,1218,625,False,10.269814502529512,2020
+education,Some college,quit_precision_10pp,projected_design,57,72,146,155,98,False,13.596491228070175,2675
+education,Some college,quit_precision_10pp,kish_only,57,72,154,163,106,False,14.298245614035087,2813
+education,Some college,quit_precision_10pp,fixed_deff_1_5,57,72,144,144,87,False,12.631578947368421,2485
+education,Some college,quit_precision_10pp,fixed_deff_2_0,57,72,192,192,135,False,16.842105263157894,3313
+education,Some college,quit_difference_10pp,projected_design,57,72,595,629,572,False,55.175438596491226,10852
+education,Some college,quit_difference_10pp,kish_only,57,72,625,661,604,False,57.98245614035088,11404
+education,Some college,quit_difference_10pp,fixed_deff_1_5,57,72,585,585,528,False,51.31578947368421,10093
+education,Some college,quit_difference_10pp,fixed_deff_2_0,57,72,779,779,722,False,68.33333333333333,13440
+education,College graduate,smoking_precision_5pp,projected_design,1017,1035,278,303,0,True,1.4896755162241888,293
+education,College graduate,smoking_precision_5pp,kish_only,1017,1035,293,319,0,True,1.568338249754179,309
+education,College graduate,smoking_precision_5pp,fixed_deff_1_5,1017,1035,325,325,0,True,1.5978367748279252,315
+education,College graduate,smoking_precision_5pp,fixed_deff_2_0,1017,1035,433,433,0,True,2.128810226155359,419
+education,College graduate,smoking_screen,projected_design,1017,1035,278,303,0,True,1.4896755162241888,293
+education,College graduate,smoking_screen,kish_only,1017,1035,293,319,0,True,1.568338249754179,309
+education,College graduate,smoking_screen,fixed_deff_1_5,1017,1035,325,325,0,True,1.5978367748279252,315
+education,College graduate,smoking_screen,fixed_deff_2_0,1017,1035,433,433,0,True,2.128810226155359,419
+education,College graduate,smoking_difference_5pp,projected_design,1017,1035,375,407,0,True,2.000983284169125,394
+education,College graduate,smoking_difference_5pp,kish_only,1017,1035,394,429,0,True,2.1091445427728615,415
+education,College graduate,smoking_difference_5pp,fixed_deff_1_5,1017,1035,437,437,0,True,2.1484759095378565,423
+education,College graduate,smoking_difference_5pp,fixed_deff_2_0,1017,1035,582,582,0,True,2.8613569321533925,563
+education,College graduate,smoking_ratio_1_5,projected_design,1017,1035,2454,2666,1649,False,13.107177974434611,2578
+education,College graduate,smoking_ratio_1_5,kish_only,1017,1035,2584,2808,1791,False,13.805309734513274,2716
+education,College graduate,smoking_ratio_1_5,fixed_deff_1_5,1017,1035,2862,2862,1845,False,14.070796460176991,2768
+education,College graduate,smoking_ratio_1_5,fixed_deff_2_0,1017,1035,3815,3815,2798,False,18.75614552605703,3689
+education,College graduate,quit_precision_10pp,projected_design,36,45,143,179,143,False,24.86111111111111,4890
+education,College graduate,quit_precision_10pp,kish_only,36,45,146,183,147,False,25.416666666666668,4999
+education,College graduate,quit_precision_10pp,fixed_deff_1_5,36,45,144,144,108,False,20.0,3934
+education,College graduate,quit_precision_10pp,fixed_deff_2_0,36,45,192,192,156,False,26.666666666666668,5245
+education,College graduate,quit_difference_10pp,projected_design,36,45,581,729,693,False,101.25,19914
+education,College graduate,quit_difference_10pp,kish_only,36,45,592,744,708,False,103.33333333333333,20324
+education,College graduate,quit_difference_10pp,fixed_deff_1_5,36,45,585,585,549,False,81.25,15981
+education,College graduate,quit_difference_10pp,fixed_deff_2_0,36,45,779,779,743,False,108.19444444444444,21280
+race_eth,"White, non-Hispanic",smoking_precision_5pp,projected_design,1795,1886,232,270,0,True,0.7158006362672322,141
+race_eth,"White, non-Hispanic",smoking_precision_5pp,kish_only,1795,1886,223,259,0,True,0.6866383881230117,136
+race_eth,"White, non-Hispanic",smoking_precision_5pp,fixed_deff_1_5,1795,1886,252,252,0,True,0.7019498607242339,139
+race_eth,"White, non-Hispanic",smoking_precision_5pp,fixed_deff_2_0,1795,1886,336,336,0,True,0.935933147632312,185
+race_eth,"White, non-Hispanic",smoking_screen,projected_design,1795,1886,108,126,0,True,0.3340402969247084,66
+race_eth,"White, non-Hispanic",smoking_screen,kish_only,1795,1886,104,121,0,True,0.3207847295864263,64
+race_eth,"White, non-Hispanic",smoking_screen,fixed_deff_1_5,1795,1886,117,117,0,True,0.32590529247910865,65
+race_eth,"White, non-Hispanic",smoking_screen,fixed_deff_2_0,1795,1886,156,156,0,True,0.43454038997214484,86
+race_eth,"White, non-Hispanic",smoking_difference_5pp,projected_design,1795,1886,946,1101,0,True,2.918875927889714,575
+race_eth,"White, non-Hispanic",smoking_difference_5pp,kish_only,1795,1886,907,1057,0,True,2.8022269353128313,552
+race_eth,"White, non-Hispanic",smoking_difference_5pp,fixed_deff_1_5,1795,1886,1027,1027,0,True,2.860724233983287,563
+race_eth,"White, non-Hispanic",smoking_difference_5pp,fixed_deff_2_0,1795,1886,1369,1369,0,True,3.8133704735376046,751
+race_eth,"White, non-Hispanic",smoking_ratio_1_5,projected_design,1795,1886,949,1106,0,True,2.9321314952279955,577
+race_eth,"White, non-Hispanic",smoking_ratio_1_5,kish_only,1795,1886,911,1061,0,True,2.812831389183457,554
+race_eth,"White, non-Hispanic",smoking_ratio_1_5,fixed_deff_1_5,1795,1886,1031,1031,0,True,2.871866295264624,565
+race_eth,"White, non-Hispanic",smoking_ratio_1_5,fixed_deff_2_0,1795,1886,1375,1375,0,True,3.83008356545961,754
+race_eth,"White, non-Hispanic",quit_precision_10pp,projected_design,152,166,147,158,6,False,5.197368421052632,1023
+race_eth,"White, non-Hispanic",quit_precision_10pp,kish_only,152,166,148,158,6,False,5.197368421052632,1023
+race_eth,"White, non-Hispanic",quit_precision_10pp,fixed_deff_1_5,152,166,144,144,0,True,4.7368421052631575,932
+race_eth,"White, non-Hispanic",quit_precision_10pp,fixed_deff_2_0,152,166,192,192,40,False,6.315789473684211,1243
+race_eth,"White, non-Hispanic",quit_difference_10pp,projected_design,152,166,599,641,489,False,21.085526315789473,4148
+race_eth,"White, non-Hispanic",quit_difference_10pp,kish_only,152,166,601,644,492,False,21.18421052631579,4167
+race_eth,"White, non-Hispanic",quit_difference_10pp,fixed_deff_1_5,152,166,585,585,433,False,19.24342105263158,3785
+race_eth,"White, non-Hispanic",quit_difference_10pp,fixed_deff_2_0,152,166,779,779,627,False,25.625,5040
+race_eth,"Black, non-Hispanic",smoking_precision_5pp,projected_design,154,162,525,586,432,False,19.025974025974026,3743
+race_eth,"Black, non-Hispanic",smoking_precision_5pp,kish_only,154,162,452,504,350,False,16.363636363636363,3219
+race_eth,"Black, non-Hispanic",smoking_precision_5pp,fixed_deff_1_5,154,162,392,392,238,False,12.727272727272727,2504
+race_eth,"Black, non-Hispanic",smoking_precision_5pp,fixed_deff_2_0,154,162,523,523,369,False,16.98051948051948,3340
+race_eth,"Black, non-Hispanic",smoking_screen,projected_design,154,162,101,113,0,True,3.668831168831169,722
+race_eth,"Black, non-Hispanic",smoking_screen,kish_only,154,162,87,97,0,True,3.1493506493506493,620
+race_eth,"Black, non-Hispanic",smoking_screen,fixed_deff_1_5,154,162,75,75,0,True,2.435064935064935,479
+race_eth,"Black, non-Hispanic",smoking_screen,fixed_deff_2_0,154,162,100,100,0,True,3.2467532467532467,639
+race_eth,"Black, non-Hispanic",smoking_difference_5pp,projected_design,154,162,2141,2391,2237,False,77.62987012987013,15269
+race_eth,"Black, non-Hispanic",smoking_difference_5pp,kish_only,154,162,1842,2057,1903,False,66.78571428571429,13136
+race_eth,"Black, non-Hispanic",smoking_difference_5pp,fixed_deff_1_5,154,162,1600,1600,1446,False,51.94805194805195,10218
+race_eth,"Black, non-Hispanic",smoking_difference_5pp,fixed_deff_2_0,154,162,2133,2133,1979,False,69.25324675324676,13621
+race_eth,"Black, non-Hispanic",smoking_ratio_1_5,projected_design,154,162,708,791,637,False,25.681818181818183,5052
+race_eth,"Black, non-Hispanic",smoking_ratio_1_5,kish_only,154,162,609,680,526,False,22.07792207792208,4343
+race_eth,"Black, non-Hispanic",smoking_ratio_1_5,fixed_deff_1_5,154,162,529,529,375,False,17.175324675324674,3379
+race_eth,"Black, non-Hispanic",smoking_ratio_1_5,fixed_deff_2_0,154,162,706,706,552,False,22.92207792207792,4509
+race_eth,"Black, non-Hispanic",quit_precision_10pp,projected_design,20,20,162,203,183,False,50.75,9982
+race_eth,"Black, non-Hispanic",quit_precision_10pp,kish_only,20,20,157,196,176,False,49.0,9638
+race_eth,"Black, non-Hispanic",quit_precision_10pp,fixed_deff_1_5,20,20,144,144,124,False,36.0,7081
+race_eth,"Black, non-Hispanic",quit_precision_10pp,fixed_deff_2_0,20,20,192,192,172,False,48.0,9441
+race_eth,"Black, non-Hispanic",quit_difference_10pp,projected_design,20,20,660,825,805,False,206.25,40566
+race_eth,"Black, non-Hispanic",quit_difference_10pp,kish_only,20,20,638,797,777,False,199.25,39189
+race_eth,"Black, non-Hispanic",quit_difference_10pp,fixed_deff_1_5,20,20,585,585,565,False,146.25,28765
+race_eth,"Black, non-Hispanic",quit_difference_10pp,fixed_deff_2_0,20,20,779,779,759,False,194.75,38304
+race_eth,Hispanic,smoking_precision_5pp,projected_design,322,330,294,296,0,True,4.596273291925466,904
+race_eth,Hispanic,smoking_precision_5pp,kish_only,322,330,312,314,0,True,4.875776397515528,959
+race_eth,Hispanic,smoking_precision_5pp,fixed_deff_1_5,322,330,225,225,0,True,3.4937888198757765,688
+race_eth,Hispanic,smoking_precision_5pp,fixed_deff_2_0,322,330,300,300,0,True,4.658385093167702,917
+race_eth,Hispanic,smoking_screen,projected_design,322,330,177,178,0,True,2.7639751552795033,544
+race_eth,Hispanic,smoking_screen,kish_only,322,330,188,189,0,True,2.9347826086956523,578
+race_eth,Hispanic,smoking_screen,fixed_deff_1_5,322,330,136,136,0,True,2.111801242236025,416
+race_eth,Hispanic,smoking_screen,fixed_deff_2_0,322,330,181,181,0,True,2.81055900621118,553
+race_eth,Hispanic,smoking_difference_5pp,projected_design,322,330,1198,1205,883,False,18.711180124223603,3681
+race_eth,Hispanic,smoking_difference_5pp,kish_only,322,330,1273,1281,959,False,19.891304347826086,3913
+race_eth,Hispanic,smoking_difference_5pp,fixed_deff_1_5,322,330,918,918,596,False,14.254658385093167,2804
+race_eth,Hispanic,smoking_difference_5pp,fixed_deff_2_0,322,330,1224,1224,902,False,19.006211180124225,3739
+race_eth,Hispanic,smoking_ratio_1_5,projected_design,322,330,1558,1568,1246,False,24.347826086956523,4789
+race_eth,Hispanic,smoking_ratio_1_5,kish_only,322,330,1656,1666,1344,False,25.869565217391305,5089
+race_eth,Hispanic,smoking_ratio_1_5,fixed_deff_1_5,322,330,1194,1194,872,False,18.540372670807454,3647
+race_eth,Hispanic,smoking_ratio_1_5,fixed_deff_2_0,322,330,1592,1592,1270,False,24.720496894409937,4863
+race_eth,Hispanic,quit_precision_10pp,projected_design,10,29,189,198,188,False,99.0,19472
+race_eth,Hispanic,quit_precision_10pp,kish_only,10,29,184,193,183,False,96.5,18980
+race_eth,Hispanic,quit_precision_10pp,fixed_deff_1_5,10,29,144,144,134,False,72.0,14161
+race_eth,Hispanic,quit_precision_10pp,fixed_deff_2_0,10,29,192,192,182,False,96.0,18882
+race_eth,Hispanic,quit_difference_10pp,projected_design,10,29,767,804,794,False,402.0,79066
+race_eth,Hispanic,quit_difference_10pp,kish_only,10,29,749,786,776,False,393.0,77296
+race_eth,Hispanic,quit_difference_10pp,fixed_deff_1_5,10,29,585,585,575,False,292.5,57529
+race_eth,Hispanic,quit_difference_10pp,fixed_deff_2_0,10,29,779,779,769,False,389.5,76607
+race_eth,"Other/multiracial, non-Hispanic",smoking_precision_5pp,projected_design,96,113,153,169,73,False,8.802083333333334,1732
+race_eth,"Other/multiracial, non-Hispanic",smoking_precision_5pp,kish_only,96,113,175,194,98,False,10.104166666666666,1988
+race_eth,"Other/multiracial, non-Hispanic",smoking_precision_5pp,fixed_deff_1_5,96,113,209,209,113,False,10.885416666666666,2141
+race_eth,"Other/multiracial, non-Hispanic",smoking_precision_5pp,fixed_deff_2_0,96,113,278,278,182,False,14.479166666666666,2848
+race_eth,"Other/multiracial, non-Hispanic",smoking_screen,projected_design,96,113,109,121,25,False,6.302083333333333,1240
+race_eth,"Other/multiracial, non-Hispanic",smoking_screen,kish_only,96,113,125,139,43,False,7.239583333333333,1424
+race_eth,"Other/multiracial, non-Hispanic",smoking_screen,fixed_deff_1_5,96,113,150,150,54,False,7.8125,1537
+race_eth,"Other/multiracial, non-Hispanic",smoking_screen,fixed_deff_2_0,96,113,199,199,103,False,10.364583333333334,2039
+race_eth,"Other/multiracial, non-Hispanic",smoking_difference_5pp,projected_design,96,113,621,687,591,False,35.78125,7038
+race_eth,"Other/multiracial, non-Hispanic",smoking_difference_5pp,kish_only,96,113,713,789,693,False,41.09375,8083
+race_eth,"Other/multiracial, non-Hispanic",smoking_difference_5pp,fixed_deff_1_5,96,113,851,851,755,False,44.322916666666664,8718
+race_eth,"Other/multiracial, non-Hispanic",smoking_difference_5pp,fixed_deff_2_0,96,113,1134,1134,1038,False,59.0625,11617
+race_eth,"Other/multiracial, non-Hispanic",smoking_ratio_1_5,projected_design,96,113,960,1062,966,False,55.3125,10879
+race_eth,"Other/multiracial, non-Hispanic",smoking_ratio_1_5,kish_only,96,113,1103,1219,1123,False,63.489583333333336,12488
+race_eth,"Other/multiracial, non-Hispanic",smoking_ratio_1_5,fixed_deff_1_5,96,113,1315,1315,1219,False,68.48958333333333,13471
+race_eth,"Other/multiracial, non-Hispanic",smoking_ratio_1_5,fixed_deff_2_0,96,113,1753,1753,1657,False,91.30208333333333,17958
+race_eth,"Other/multiracial, non-Hispanic",quit_precision_10pp,projected_design,9,11,120,136,125,False,66.66666666666667,13112
+race_eth,"Other/multiracial, non-Hispanic",quit_precision_10pp,kish_only,9,11,157,178,167,False,87.22222222222223,17155
+race_eth,"Other/multiracial, non-Hispanic",quit_precision_10pp,fixed_deff_1_5,9,11,144,144,135,False,80.0,15735
+race_eth,"Other/multiracial, non-Hispanic",quit_precision_10pp,fixed_deff_2_0,9,11,192,192,183,False,106.66666666666667,20980
+race_eth,"Other/multiracial, non-Hispanic",quit_difference_10pp,projected_design,9,11,488,554,543,False,271.1111111111111,53323
+race_eth,"Other/multiracial, non-Hispanic",quit_difference_10pp,kish_only,9,11,636,722,711,False,353.3333333333333,69494
+race_eth,"Other/multiracial, non-Hispanic",quit_difference_10pp,fixed_deff_1_5,9,11,585,585,576,False,325.0,63921
+race_eth,"Other/multiracial, non-Hispanic",quit_difference_10pp,fixed_deff_2_0,9,11,779,779,770,False,432.77777777777777,85119
