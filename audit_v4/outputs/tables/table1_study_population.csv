@@ -1,0 +1,24 @@
+variable,level,Polk County,Nearby counties,Other metro counties,Iowa overall
+Adults represented per year (weighted),,"341,514","244,078","673,906","2,432,811"
+Respondents (unweighted n),,"14,569","11,437","34,287","124,819"
+age_group,18-24,11.8,18.1,15.2,13.6
+age_group,25-34,18.9,15.8,17.1,15.8
+age_group,35-44,18.3,16.4,16.0,15.6
+age_group,45-54,16.9,14.7,15.5,15.7
+age_group,55-64,15.7,15.2,15.6,16.5
+age_group,65+,18.4,19.8,20.6,22.7
+education,College graduate,34.1,32.2,28.7,25.4
+education,High school graduate,26.0,27.6,28.6,31.3
+education,Less than high school,7.6,5.0,7.5,8.7
+education,Some college,32.3,35.1,35.1,34.6
+income,$25k-<50k,19.8,18.9,21.5,22.2
+income,$50k-<75k,15.1,15.0,14.8,15.5
+income,$75k+,38.2,38.7,32.5,30.9
+income,<$25k,14.5,13.8,17.2,16.3
+income,Not reported,12.4,13.6,14.0,15.1
+race_eth,"Black, non-Hispanic",5.8,1.7,5.3,3.2
+race_eth,Hispanic,6.9,3.0,4.5,5.2
+race_eth,"Other/multiracial, non-Hispanic",6.8,5.4,5.1,4.4
+race_eth,"White, non-Hispanic",80.5,89.9,85.1,87.2
+sex,Female,51.5,48.3,51.0,50.7
+sex,Male,48.5,51.7,49.0,49.3

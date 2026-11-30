@@ -1,0 +1,17 @@
+{
+  "source_commit": "de6e5b25719af4708e397f38784e0fb55850f192",
+  "v3_tables_reproduced": 25,
+  "earlier_state_tobacco_answers_among_2021_partial_nonrespondents": 3,
+  "post2020_nonresponse_n": 369,
+  "post2020_partial_nonresponse_n": 358,
+  "2023_qst20_smokers": 34,
+  "helper_candidates": [
+    "test_v3/brfss_polk.py",
+    "test_v1/brfss_polk.py"
+  ],
+  "v3_badge_target_exists": false,
+  "mandatory_independent_score_checks": 15,
+  "mandatory_package_checks": 6,
+  "calibration_derivative_checks": 3,
+  "status": "PASS"
+}

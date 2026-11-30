@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "protected_source_files": 149,
+  "source_commit": "de6e5b25719af4708e397f38784e0fb55850f192",
+  "notebook_code_cells_executed": 34,
+  "notebook_engine": "IPython in-process; no Colab-host run",
+  "v3_tables_reproduced": 25,
+  "samplics_checks": 6,
+  "independent_annual_score_checks": 15,
+  "calibration_derivative_checks": 3,
+  "report_pdf_pages": {
+    "findings": 9,
+    "audit": 5,
+    "brief": 1
+  },
+  "layout_review": "All PDF and Word pages visually reviewed",
+  "publication_scope": "Only audit_v4; no previous source file modified"
+}

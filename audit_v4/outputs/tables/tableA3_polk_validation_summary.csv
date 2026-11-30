@@ -1,0 +1,3 @@
+rule,assigned_any_county_pct,polk_assigned_2011_2025,reference_polk_2013_2025,true_pos,false_pos,reference_unassigned,reference_other_county,sensitivity_pct,ppv_pct,min_year_sensitivity_pct,min_year_ppv_pct
+Permissive (v1/v3),95.47584902939457,14569,13435,12821,26,605,9,95.42984741347227,99.7976181209621,92.79069767441861,99.625468164794
+Conservative (audit_v2),92.27120871021238,14468,13435,12733,17,695,7,94.77484183103833,99.86666666666666,91.86046511627907,99.65665236051503
